@@ -450,6 +450,14 @@ h1 {
   font-size: 16px;
 }
 
+.creator-link {
+  color: var(--accent);
+}
+
+.creator-link:hover {
+  text-decoration: underline;
+}
+
 .game-dialog {
   width: min(1000px, calc(100% - 28px));
   max-width: none;
