@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d19">
+    <title>Yıldız Toplayıcı</title>
+    <link rel="stylesheet" href="./game.css">
+    <script src="./game.js" defer></script>
+  </head>
+  <body>
+    <main class="game">
+      <header class="game-header">
+        <div>
+          <p class="eyebrow">UZAY ARCADE</p>
+          <h1>Yıldız Toplayıcı</h1>
+        </div>
+        <div class="score-box" aria-live="polite">
+          <span>SKOR</span>
+          <strong id="score">0</strong>
+        </div>
+      </header>
+      <div class="canvas-wrap">
+        <canvas id="game-canvas" width="720" height="440" aria-label="Yıldız toplama oyunu"></canvas>
+        <div id="start-screen" class="start-screen">
+          <span class="start-icon" aria-hidden="true">✦</span>
+          <h2 id="screen-title">Hazır mısın?</h2>
+          <p id="screen-message">Yıldızları topla, asteroitlere çarpma!</p>
+          <button id="start-button" type="button">Oyuna başla</button>
+        </div>
+      </div>
+      <div class="game-footer">
+        <span>Yıldızları topla <b>✦</b> · Asteroitlerden kaç <i>●</i></span>
+        <div class="touch-controls" aria-label="Dokunmatik yön kontrolleri">
+          <button type="button" data-direction="left" aria-label="Sola git">←</button>
+          <button type="button" data-direction="right" aria-label="Sağa git">→</button>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

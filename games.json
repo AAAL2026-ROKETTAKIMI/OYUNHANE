@@ -1,0 +1,12 @@
+{
+  "games": [
+    {
+      "title": "Yıldız Toplayıcı",
+      "description": "Uzay gemini yönet, yıldızları topla ve asteroitlerden kaç.",
+      "category": "Arcade",
+      "icon": "✦",
+      "path": "./games/yildiz-toplayici/index.html",
+      "controls": "← → veya A / D tuşları. Dokunmatik ekranda yön düğmelerini kullan."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101522">
+    <meta name="description" content="OYUNHANE'de tarayıcı oyunlarını keşfet ve hemen oyna.">
+    <title>OYUNHANE — Oyununu seç, hemen oyna</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="OYUNHANE ana sayfa">
+        <span class="brand-icon" aria-hidden="true">O</span>
+        <span>OYUN<span class="brand-accent">HANE</span></span>
+      </a>
+      <span class="topbar-note"><span class="status-dot"></span> Tarayıcıda oynamaya hazır</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">OYUNUN YENİ ADRESİ</p>
+          <h1 id="hero-title">Bir oyun seç.<br><span class="text-accent">Dünyana dal.</span></h1>
+          <p class="hero-description">İndirme yok, bekleme yok. Sevdiğin oyunları doğrudan tarayıcında keşfet ve oyna.</p>
+          <a class="hero-button" href="#oyunlar">Oyunları keşfet <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-planet"><span>✦</span></div>
+          <span class="spark spark-one">✦</span>
+          <span class="spark spark-two">✧</span>
+          <span class="spark spark-three">✦</span>
+          <span class="hero-caption">OYNA<br>●<br>TEKRAR</span>
+        </div>
+      </section>
+
+      <section class="library" id="oyunlar" aria-labelledby="library-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">OYUN KÜTÜPHANESİ</p>
+            <h2 id="library-title">Sıradaki favorin</h2>
+          </div>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Oyun ara</span>
+            <input id="game-search" type="search" placeholder="Oyun ara..." autocomplete="off">
+          </label>
+        </div>
+        <p id="library-status" class="library-status" role="status">Oyunlar yükleniyor...</p>
+        <div id="game-grid" class="game-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="./">
+        <span class="brand-icon" aria-hidden="true">O</span>
+        <span>OYUN<span class="brand-accent">HANE</span></span>
+      </a>
+      <p>Oyun keyfi, tek tık uzağında.</p>
+    </footer>
+
+    <dialog id="game-dialog" class="game-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <div>
+          <p class="eyebrow">ŞİMDİ OYNUYORSUN</p>
+          <h2 id="dialog-title"></h2>
+        </div>
+        <button id="close-game" class="close-button" type="button" aria-label="Oyunu kapat">×</button>
+      </div>
+      <div class="game-frame-wrap">
+        <iframe id="game-frame" title="Tarayıcı oyunu" sandbox="allow-scripts allow-pointer-lock" allowfullscreen></iframe>
+      </div>
+      <p id="dialog-controls" class="dialog-controls"></p>
+    </dialog>
+  </body>
+</html>
